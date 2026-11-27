@@ -1,1 +1,0 @@
-# thayci-store
